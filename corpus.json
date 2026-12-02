@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/arrecifes/acts",
+ "path": "argentina/buenos-aires/arrecifes/acts",
+ "acts": 206,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Arrecifes (SIBOM)",
+ "name": "Arrecifes",
+ "code": "AR-B-ARRECIFES",
+ "language": "es",
+ "coverage": "206 acts, 206 dated versions from 2018-01-05 to 2026-08-27; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-01-05",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Arrecifes (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
